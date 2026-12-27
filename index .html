@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>С наступающим! 🎄</title>
+<style>
+body{margin:0;height:100dvh;background:#000;display:grid;place-items:center;font:18px monospace}
+button{font:inherit;color:#fff;background:#ff2e88;border:0;border-radius:30px;padding:16px 44px}
+video{position:fixed;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+video[hidden]{display:none}
+</style>
+<button>открыть 🎁</button>
+<video src="mishka.mp4" playsinline loop preload="auto" hidden></video>
+<script>
+const b=document.querySelector('button'),v=document.querySelector('video');
+b.onclick=()=>{v.hidden=false;v.play()};
+</script>
+</html>
